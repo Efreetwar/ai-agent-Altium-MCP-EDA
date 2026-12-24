@@ -1,0 +1,224 @@
+{
+  "spec": "USB-C 5V input / 3.3V plus 5V output power breakout, about 30x25 mm, two-layer 1.6 mm PCB. Allowed parts only: USB-C 16P power-only receptacle with two 5.1k pull-downs on CC1/CC2 to GND, one AMS1117-3.3 SOT-223 LDO, input capacitors 10uF plus 100nF, output capacitors 10uF plus 100nF, one power LED with 1k current-limit resistor, and one 1x4 2.54 mm header with pin 1 5V, pin 2 3.3V, pin 3 GND, pin 4 GND. No MCU, crystal, USB data, fuse, ESD or other features. Use only self-contained symbols and footprints in the new project libraries.",
+  "summary": "USB-C 16P VBUS supplies the V5 rail. Each CC pin has its own 5.1k pull-down to GND. V5 feeds the 1x4 output header and the AMS1117-3.3 input; the input rail is decoupled by 10uF and 100nF close to VIN. The LDO output is the 3V3 rail, decoupled by 10uF and 100nF close to VOUT, and feeds the header. A red power LED runs from 3V3 through a 1k resistor to GND. The SOT-223 tab is internally VOUT and is represented as a second land numbered 2.",
+  "topology": "ldo",
+  "sheets": [
+    {
+      "name": "main",
+      "title": "USB-C Power Breakout",
+      "size": "A4"
+    }
+  ],
+  "zones": [],
+  "parts": [
+    {
+      "refdes": "J1",
+      "lib_ref": "TYPE-C-31-M-12",
+      "lib_path": "D:\\Altium\\USB-C-Power-Breakout\\libs\\USB-C-Power-Breakout.SchLib",
+      "value": "TYPE-C-31-M-12",
+      "footprint": "USB-C_SMD-TYPE-C-31-M-12",
+      "manufacturer": "Korean Hroparts Elec",
+      "mpn": "TYPE-C-31-M-12",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/9e56b777c022540fcce7c7f67825f55e.pdf?productCode=C165948",
+      "status": "needs_creation",
+      "sheet": "main",
+      "role": "vin_conn",
+      "rationale": "Common LCSC C165948 16P USB-C receptacle; power-only use; inlet document was the Korean Hroparts manufacturer drawing downloaded from LCSC."
+    },
+    {
+      "refdes": "U1",
+      "lib_ref": "AMS1117-3.3",
+      "lib_path": "D:\\Altium\\USB-C-Power-Breakout\\libs\\USB-C-Power-Breakout.SchLib",
+      "value": "AMS1117-3.3",
+      "footprint": "SOT-223-3_AMS1117",
+      "manufacturer": "Advanced Monolithic Systems",
+      "mpn": "AMS1117-3.3",
+      "datasheet_url": "http://www.advanced-monolithic.com/pdf/ds1117.pdf",
+      "status": "needs_creation",
+      "sheet": "main",
+      "role": "ldo",
+      "rationale": "Manufacturer datasheet fixed 3.3V 1A LDO in SOT-223. Pin 1 is Ground/Adjust, pin 2 and tab are VOUT, pin 3 is VIN."
+    },
+    {
+      "refdes": "R1",
+      "lib_ref": "R_0603",
+      "lib_path": "D:\\Altium\\USB-C-Power-Breakout\\libs\\USB-C-Power-Breakout.SchLib",
+      "value": "5.1k",
+      "footprint": "R_0603",
+      "status": "needs_creation",
+      "sheet": "main",
+      "role": "cc1_pulldown",
+      "rationale": "5.1k 1% CC1 pull-down identifies a 5V upstream source."
+    },
+    {
+      "refdes": "R2",
+      "lib_ref": "R_0603",
+      "lib_path": "D:\\Altium\\USB-C-Power-Breakout\\libs\\USB-C-Power-Breakout.SchLib",
+      "value": "5.1k",
+      "footprint": "R_0603",
+      "status": "needs_creation",
+      "sheet": "main",
+      "role": "cc2_pulldown",
+      "rationale": "5.1k 1% CC2 pull-down identifies a 5V upstream source."
+    },
+    {
+      "refdes": "C1",
+      "lib_ref": "C_0805",
+      "lib_path": "D:\\Altium\\USB-C-Power-Breakout\\libs\\USB-C-Power-Breakout.SchLib",
+      "value": "10uF",
+      "footprint": "C_0805",
+      "status": "needs_creation",
+      "sheet": "main",
+      "role": "cin_bulk",
+      "rationale": "10uF input bulk capacitor close to U1 VIN."
+    },
+    {
+      "refdes": "C2",
+      "lib_ref": "C_0603",
+      "lib_path": "D:\\Altium\\USB-C-Power-Breakout\\libs\\USB-C-Power-Breakout.SchLib",
+      "value": "100nF",
+      "footprint": "C_0603",
+      "status": "needs_creation",
+      "sheet": "main",
+      "role": "cin_hf",
+      "rationale": "100nF input high-frequency decoupling close to U1 VIN."
+    },
+    {
+      "refdes": "C3",
+      "lib_ref": "C_0805",
+      "lib_path": "D:\\Altium\\USB-C-Power-Breakout\\libs\\USB-C-Power-Breakout.SchLib",
+      "value": "10uF",
+      "footprint": "C_0805",
+      "status": "needs_creation",
+      "sheet": "main",
+      "role": "cout_bulk",
+      "rationale": "10uF output bulk capacitor close to U1 VOUT."
+    },
+    {
+      "refdes": "C4",
+      "lib_ref": "C_0603",
+      "lib_path": "D:\\Altium\\USB-C-Power-Breakout\\libs\\USB-C-Power-Breakout.SchLib",
+      "value": "100nF",
+      "footprint": "C_0603",
+      "status": "needs_creation",
+      "sheet": "main",
+      "role": "cout_hf",
+      "rationale": "100nF output high-frequency decoupling close to U1 VOUT."
+    },
+    {
+      "refdes": "D1",
+      "lib_ref": "LED_0603",
+      "lib_path": "D:\\Altium\\USB-C-Power-Breakout\\libs\\USB-C-Power-Breakout.SchLib",
+      "value": "Red",
+      "footprint": "LED_0603",
+      "status": "needs_creation",
+      "sheet": "main",
+      "role": "power_led",
+      "rationale": "Red 0603 LED as 3V3 output indicator; pin 1 is anode, pin 2 is cathode."
+    },
+    {
+      "refdes": "R3",
+      "lib_ref": "R_0603",
+      "lib_path": "D:\\Altium\\USB-C-Power-Breakout\\libs\\USB-C-Power-Breakout.SchLib",
+      "value": "1k",
+      "footprint": "R_0603",
+      "status": "needs_creation",
+      "sheet": "main",
+      "role": "led_resistor",
+      "rationale": "1k 1% LED current limit, about 1.3 mA at 3.3V output."
+    },
+    {
+      "refdes": "J2",
+      "lib_ref": "HDR_1x4_2.54mm",
+      "lib_path": "D:\\Altium\\USB-C-Power-Breakout\\libs\\USB-C-Power-Breakout.SchLib",
+      "value": "1x4 2.54mm",
+      "footprint": "HDR_1x4_2.54mm",
+      "status": "needs_creation",
+      "sheet": "main",
+      "role": "vout_conn",
+      "rationale": "1x4 2.54 mm output header. Pin 1 V5, pin 2 V3V3, pin 3 GND, pin 4 GND."
+    }
+  ],
+  "nets": [
+    {
+      "name": "V5",
+      "is_power": true,
+      "is_ground": false,
+      "role": "high_current",
+      "pins": [
+        {"refdes": "J1", "pin": "A4B9"},
+        {"refdes": "J1", "pin": "B4A9"},
+        {"refdes": "U1", "pin": "3"},
+        {"refdes": "C1", "pin": "1"},
+        {"refdes": "C2", "pin": "1"},
+        {"refdes": "J2", "pin": "1"}
+      ]
+    },
+    {
+      "name": "V3V3",
+      "is_power": true,
+      "is_ground": false,
+      "role": "high_current",
+      "pins": [
+        {"refdes": "U1", "pin": "2"},
+        {"refdes": "C3", "pin": "1"},
+        {"refdes": "C4", "pin": "1"},
+        {"refdes": "D1", "pin": "1"},
+        {"refdes": "J2", "pin": "2"}
+      ]
+    },
+    {
+      "name": "GND",
+      "is_power": false,
+      "is_ground": true,
+      "role": "high_current",
+      "pins": [
+        {"refdes": "J1", "pin": "A1B12"},
+        {"refdes": "J1", "pin": "B1A12"},
+        {"refdes": "U1", "pin": "1"},
+        {"refdes": "R1", "pin": "2"},
+        {"refdes": "R2", "pin": "2"},
+        {"refdes": "C1", "pin": "2"},
+        {"refdes": "C2", "pin": "2"},
+        {"refdes": "C3", "pin": "2"},
+        {"refdes": "C4", "pin": "2"},
+        {"refdes": "R3", "pin": "2"},
+        {"refdes": "J2", "pin": "3"},
+        {"refdes": "J2", "pin": "4"}
+      ]
+    },
+    {
+      "name": "CC1",
+      "is_power": false,
+      "is_ground": false,
+      "role": "control",
+      "pins": [
+        {"refdes": "J1", "pin": "A5"},
+        {"refdes": "R1", "pin": "1"}
+      ]
+    },
+    {
+      "name": "CC2",
+      "is_power": false,
+      "is_ground": false,
+      "role": "control",
+      "pins": [
+        {"refdes": "J1", "pin": "B5"},
+        {"refdes": "R2", "pin": "1"}
+      ]
+    },
+    {
+      "name": "LED_K",
+      "is_power": false,
+      "is_ground": false,
+      "role": "indicator",
+      "pins": [
+        {"refdes": "D1", "pin": "2"},
+        {"refdes": "R3", "pin": "1"}
+      ]
+    }
+  ],
+  "bom": [],
+  "design_rules": [],
+  "open_questions": []
+}

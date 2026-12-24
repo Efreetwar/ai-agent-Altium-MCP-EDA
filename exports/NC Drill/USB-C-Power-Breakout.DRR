@@ -1,0 +1,19 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: USB-C-Power-Breakout.PcbDoc   2026/12/23  15:43:10
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : USB-C-Power-Breakout-RoundHoles.TXT
+ASCII SlotHoles File : USB-C-Power-Breakout-SlotHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      12mil (0.305mm)                                           Round             1         PTH        0.00inch (0.00mm)
+T2      28mil (0.711mm)                                           Round             10        PTH        2.87inch (72.83mm)
+T3      31mil (0.787mm)                                           Slot              4         PTH        1.44inch (36.50mm)
+T4      39mil (1mm)                                               Round             4         PTH        0.30inch (7.62mm)
+T5      12mil (0.305mm)                                           Round             2         NPTH       0.23inch (5.79mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              21
+
+Total Processing Time (hh:mm:ss) : 00:00:00

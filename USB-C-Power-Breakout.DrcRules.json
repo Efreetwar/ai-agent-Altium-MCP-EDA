@@ -1,0 +1,371 @@
+{
+ "board": "D:\\Altium\\USB-C-Power-Breakout\\USB-C-Power-Breakout.PcbDoc",
+ "approved_at": "2026-12-23T15:32:28",
+ "note": "Approved for USB-C-Power-Breakout prototype: 6 mil clearance, 20 mil power routing, fine-pitch USB-C mask slivers and silkscreen are fabrication/legend warnings; stale room disabled.",
+ "fingerprint": "502a90332a0fb830",
+ "rules": [
+  {
+   "name": "AssemblyTestpoint",
+   "descriptor": "Assembly Testpoint Style (Under Component=Yes) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "AssemblyTestPointUsage",
+   "descriptor": "Assembly Testpoint Usage (Valid =One Required, Allow multiple per net=No) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "Clearance",
+   "descriptor": "Clearance Constraint (Gap=6mil) (All),(All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "gap_mm": 0.1524,
+   "from_schematic": false
+  },
+  {
+   "name": "ComponentClearance",
+   "descriptor": "Component Clearance Constraint ( Horizontal Gap = 10mil, Vertical Gap = 10mil ) (All),(All) ",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "gap_mm": 0.254,
+   "from_schematic": false
+  },
+  {
+   "name": "DiffPairsRouting",
+   "descriptor": "Differential Pairs Uncoupled Length using the Gap Constraints (Min=10mil) (Max=10mil) (Prefered=10mil)  and Width Constraints (Min=15mil) (Max=15mil) (Prefered=15mil) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "FabricationTestpoint",
+   "descriptor": "Fabrication Testpoint Style (Under Component=Yes) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "FabricationTestPointUsage",
+   "descriptor": "Fabrication Testpoint Usage (Valid =One Required, Allow multiple per net=No) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "Fanout_BGA",
+   "descriptor": "Fanout Control Rule ( (IsBGA) )",
+   "scope_1": "IsBGA",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "Fanout_Default",
+   "descriptor": "Fanout Control Rule ( (All) )",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 5,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "Fanout_LCC",
+   "descriptor": "Fanout Control Rule ( (IsLCC) )",
+   "scope_1": "IsLCC",
+   "scope_2": "All",
+   "priority": 2,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "Fanout_Small",
+   "descriptor": "Fanout Control Rule ( ((CompPinCount < 5)) )",
+   "scope_1": "(CompPinCount < 5)",
+   "scope_2": "All",
+   "priority": 4,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "Fanout_SOIC",
+   "descriptor": "Fanout Control Rule ( (IsSOIC) )",
+   "scope_1": "IsSOIC",
+   "scope_2": "All",
+   "priority": 3,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "Height",
+   "descriptor": "Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "HoleSize",
+   "descriptor": "Hole Size Constraint (Min=1mil) (Max=100mil) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "HoleToHoleClearance",
+   "descriptor": "Hole To Hole Clearance (Gap=10mil) (All),(All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "gap_mm": 0.254,
+   "from_schematic": false
+  },
+  {
+   "name": "LayerPairs",
+   "descriptor": "Pads and Vias to follow the Drill pairs settings",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "MinimumSolderMaskSliver",
+   "descriptor": "Minimum Solder Mask Sliver (Gap=10mil) (Disabled)(All),(All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": false,
+   "from_schematic": false
+  },
+  {
+   "name": "NetAntennae",
+   "descriptor": "Net Antennae (Tolerance=0mil) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "PasteMaskExpansion",
+   "descriptor": "Paste Mask Expansion (Expansion =0mil) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "PlaneClearance",
+   "descriptor": "Power Plane Clearance (Clearance =20mil) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "PlaneConnect",
+   "descriptor": "Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "PolygonConnect",
+   "descriptor": "Polygon Connect Rule(Relief Connect )(Conductor Width=10mil) (Relief Angle=90 Angle) (Entries=4) (Air Gap Width=10mil) (All),(All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "RoutingCorners",
+   "descriptor": "Routing Corners (Style=45-Degree) (Min Setback=100mil) (Max Setback=100mil) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "RoutingLayers",
+   "descriptor": "Routing Layers(All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "RoutingPriority",
+   "descriptor": "TRoutingPriorityRule(Priority=0) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "RoutingTopology",
+   "descriptor": "Routing Topology Rule(Topology=Shortest) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "RoutingVias",
+   "descriptor": "Routing Via (MinHoleWidth=12mil) (MaxHoleWidth=28mil) (PreferredHoleWidth=28mil) (MinWidth=24mil) (MaxWidth=50mil) (PreferedWidth=50mil) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "ShortCircuit",
+   "descriptor": "Short-Circuit Constraint (Allowed=No) (All),(All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "SilkToBoardRegionClearance",
+   "descriptor": "Silk primitive without silk layer",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "SilkToSilkClearance",
+   "descriptor": "Silk to Silk (Clearance=10mil) (Disabled)(All),(All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": false,
+   "from_schematic": false
+  },
+  {
+   "name": "SilkToSolderMaskClearance",
+   "descriptor": "Silk To Solder Mask (Clearance=10mil) (Disabled)(IsPad),(All)",
+   "scope_1": "IsPad",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": false,
+   "from_schematic": false
+  },
+  {
+   "name": "SolderMaskExpansion",
+   "descriptor": "Solder Mask Expansion (Expansion =4mil) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "UnpouredPolygon",
+   "descriptor": "Modified Polygon (Allow modified: No), (Allow shelved: No)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "UnRoutedNet",
+   "descriptor": "Un-Routed Net Constraint ( (All) )",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  },
+  {
+   "name": "USB-C-Power-Breakout",
+   "descriptor": "Room USB-C-Power-Breakout (Bounding Region = (7045mil, 1060mil, 9440mil, 1630mil) (Disabled)(InComponentClass('USB-C-Power-Breakout'))",
+   "scope_1": "InComponentClass('USB-C-Power-Breakout')",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": false,
+   "from_schematic": false
+  },
+  {
+   "name": "Width",
+   "descriptor": "Width Constraint (Min=8mil) (Max=20mil) (Preferred=20mil) (All)",
+   "scope_1": "All",
+   "scope_2": "All",
+   "priority": 1,
+   "enabled": true,
+   "drc_enabled": true,
+   "from_schematic": false
+  }
+ ]
+}

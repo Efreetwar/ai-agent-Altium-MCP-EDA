@@ -1,0 +1,9 @@
+Designator(s),Quantity,Value / Comment,Footprint,Manufacturer,MPN,Supplier Part,Datasheet,Selection Basis / Notes
+"C1, C3",2,10uF,C_0805,Generic,,,"","0805 ceramic bulk capacitors; input and output rails; 10uF + 100nF chosen by user constraint instead of the AMS1117 datasheet's 22uF tantalum recommendation"
+"C2, C4",2,100nF,C_0603,Generic,,,"","0603 ceramic high-frequency decoupling; place close to U1 VIN/VOUT"
+D1,1,Red,LED_0603,Generic,,,"","0603 red LED; 3.3V power indicator; pin 1 anode"
+J1,1,TYPE-C-31-M-12,USB-C_SMD-TYPE-C-31-M-12,Korean Hroparts Elec,TYPE-C-31-M-12,C165948,https://datasheet.lcsc.com/datasheet/pdf/9e56b777c022540fcce7c7f67825f55e.pdf?productCode=C165948,"USB-C 16P power-only receptacle; CC1/CC2 each pulled to GND through 5.1k"
+J2,1,1x4 2.54mm,HDR_1x4_2.54mm,Generic,,,"","1x4 2.54 mm through-hole header; pin 1=5V pin 2=3.3V pin 3=GND pin 4=GND"
+"R1, R2",2,5.1k,R_0603,Generic,,,"","0603 1% CC1/CC2 pull-down resistors; advertise a 5V USB-C source"
+R3,1,1k,R_0603,Generic,,,"","0603 1% LED current-limit resistor; about 1.3 mA at 3.3V"
+U1,1,AMS1117-3.3,SOT-223-3_AMS1117,Advanced Monolithic Systems,AMS1117-3.3,,http://www.advanced-monolithic.com/pdf/ds1117.pdf,"1A fixed 3.3V LDO in SOT-223; pin 1=GND/Adjust pin 2 and tab=VOUT pin 3=VIN"
