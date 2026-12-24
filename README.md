@@ -1,6 +1,6 @@
 # AI Agent + Altium Designer MCP 自动画板测试记录
 
-本仓库保存 Codex 通过 `eda-agent` MCP 服务器驱动本地 Altium Designer 22，从零创建并完成的一块 USB-C 5V 输入、5V/3.3V 输出电源转接板的原始产出。该内容用于记录 AI 自动画板测试过程和结果，**未经硬件工程师人工审核，不应直接作为量产设计交付**。
+本仓库保存 Codex 通过 `eda-agent` MCP 服务器驱动本地 Altium Designer 22，从零创建并完成的一块 USB-C 5V 输入、5V/3.3V 输出电源转接板的原始产出。该内容用于记录 AI 自动画板测试过程和结果，**产物未经硬件工程师人工审核，为原生ai产物**。
 
 ## 结果摘要
 
